@@ -1,0 +1,5 @@
+{
+  "name": "Convolution Resolver",
+  "description": "An interactive web application to compute and visualize the discrete convolution of two user-defined functions or signals. Input your sequences, and see the result instantly in a chart.",
+  "requestFramePermissions": []
+}
